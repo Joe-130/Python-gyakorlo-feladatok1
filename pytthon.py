@@ -26,7 +26,7 @@ elif szam % 2 == 1:
 2. feladat – Szelekció + logikai operátorok
 Feladat: Kérj be három számot, majd írd ki, hogy mindhárom páros, mindhárom páratlan, vagy
 kevert.
-"""
+
 
 lista = []
 for i in range(3):
@@ -45,4 +45,30 @@ elif paros_szam == 3:
     print("Mind a három páros")
 else:
     print("Kevert")
+
+"""
+
+"""
+3. feladat – Iteráció (for loop) + lista kezelése
+Feladat: Kérj be egy egész számot n, majd generálj egy listát az 1-től n-ig terjedő számokból. Írd ki,
+mely számok oszthatók 3-mal, és add össze ezeket.
+"""
     
+n = int(input("Kérlek adj meg egy egész számot: "))
+
+lista = []
+for i in range (1,n+1):
+    lista.append(i)
+print(lista)
+
+harommal_oszthato = []
+for i in lista:
+    if i % 3 == 0:
+        harommal_oszthato.append(i)
+print(f" A következő számok oszthatóak hárommal: {harommal_oszthato}")
+
+osszeg = (0)
+for szam in harommal_oszthato:
+    osszeg = szam + osszeg
+
+print(f"Összegük: {osszeg}") 
