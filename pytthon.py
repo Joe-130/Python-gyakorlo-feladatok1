@@ -97,4 +97,57 @@ for kulcs, ertek in stat.items():
 
 """
 
+"""
+5. feladat – OOP alapok (kicsit összetettebb)
+Feladat: Hozz létre egy Diak osztályt a következőkkel: - Attribútumok:
+nev (string), eletkor (int), jegyek (lista int) - Metódusok:
+- atlag() – visszaadja a jegyek átlagát
+- bemutatkozas() – kiírja: &quot;Szia, [név] vagyok, [életkor] éves.&quot;
+- szinten() – visszaadja, hogy a diák Jó, Közepes vagy Gyenge a jegyek átlaga alapján.
+"""
 
+class diak:
+    
+    def __init__(self,nev =(),eletkor = int(), jegyek =[],):
+        self.nev = nev
+        self.eletkor = eletkor
+        self.jegyek = jegyek 
+
+
+    def bemutat(self):
+        print(f"Szia {self.nev} vagyok, {self.eletkor} éves")
+
+
+    def atlag(self):
+        jegyek_osszege = (0)
+        for jegy in self.jegyek:
+            jegyek_osszege = jegyek_osszege +jegy
+
+        atlagertek = jegyek_osszege / len(self.jegyek)
+        if atlagertek < 3:
+            szovegesertek = "Gyenge"
+        elif atlagertek > 3 and atlagertek < 4:
+           szovegesertek = "Közepes"
+        else:
+           szovegesertek ="Jó"
+        return szovegesertek
+    
+    def atlag_szam(self):
+        jegyek_osszege = (0)
+        for jegy in self.jegyek:
+            jegyek_osszege = jegyek_osszege +jegy
+
+        atlagertek = jegyek_osszege / len(self.jegyek)
+        return atlagertek
+        
+Klara = diak("Klára",16,[3,2,5,4,4])
+Bela = diak("Béla",14,[4,3,5,5])
+
+print(Bela.bemutat())
+print(Bela.atlag_szam())
+print(Bela.atlag())
+
+print(Klara.bemutat())
+print(Klara.atlag_szam())
+print(Klara.atlag())
+        
