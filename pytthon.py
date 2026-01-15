@@ -52,7 +52,7 @@ else:
 3. feladat – Iteráció (for loop) + lista kezelése
 Feladat: Kérj be egy egész számot n, majd generálj egy listát az 1-től n-ig terjedő számokból. Írd ki,
 mely számok oszthatók 3-mal, és add össze ezeket.
-"""
+
     
 n = int(input("Kérlek adj meg egy egész számot: "))
 
@@ -72,3 +72,29 @@ for szam in harommal_oszthato:
     osszeg = szam + osszeg
 
 print(f"Összegük: {osszeg}") 
+"""
+
+
+
+"""
+4. feladat – Iteráció + feltételes logika + string kezelés
+Feladat: Kérj be egy mondatot, majd számold meg a magánhangzók számát és listázd ki, hogy
+melyik magánhangzó hányszor fordul elő.
+
+
+maganhangzok = ["a","á","e","é","ö","ü","ó","ő","ú","ű","i","í"]
+mondat = input("Adj meg egy mondatot: ")
+stat = {"a": 0, "á": 0, "e": 0, "é": 0, "i": 0, "í": 0, "o": 0, "ó": 0, "ö": 0, "ő": 0, "u": 0, "ú": 0, "ü": 0, "ű": 0}
+
+for betu in mondat:
+    if betu in maganhangzok:
+        stat[betu] += 1
+
+print("\n Magánhangzók előfordulása:")
+for kulcs, ertek in stat.items():
+    if ertek > 0:
+        print(f"{kulcs}: {ertek} db")
+
+"""
+
+
